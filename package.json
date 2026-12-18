@@ -1,0 +1,41 @@
+{
+  "name": "x402router-mcp",
+  "version": "1.0.0",
+  "description": "MCP Server for x402Router.com — Non-Custodial 8-DEX Safe-Swap Calldata Router (10 bps M2M, GoPlus Anti-Honeypot) & Base USDC HTTP 402 Real-Time Data Oracles.",
+  "license": "MIT",
+  "type": "module",
+  "mcpName": "com.x402router/mcp",
+  "bin": {
+    "x402router-mcp": "./bin/cli.mjs"
+  },
+  "files": [
+    "bin/",
+    "server.json",
+    "smithery.yaml",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vance-engine/x402router-mcp.git"
+  },
+  "homepage": "https://x402router.com",
+  "bugs": {
+    "url": "https://github.com/vance-engine/x402router-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "x402",
+    "base",
+    "usdc",
+    "dex-aggregator",
+    "solana",
+    "lifi",
+    "defi",
+    "ai-agents"
+  ]
+}

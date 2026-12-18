@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "x402router-mcp"
+version = "1.0.0"
+description = "MCP Server for x402Router.com — Non-Custodial 8-DEX Safe-Swap Calldata Router & Base USDC HTTP 402 Real-Time Data Oracles."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "x402Router Contributors" }]
+keywords = ["mcp", "x402", "base", "usdc", "dex", "solana", "defi", "ai-agents"]
+dependencies = []
+
+[project.urls]
+Homepage = "https://x402router.com"
+Repository = "https://github.com/vance-engine/x402router-mcp"
+
+[project.scripts]
+x402router-mcp = "x402router_mcp.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["x402router_mcp*"]
