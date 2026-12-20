@@ -1,11 +1,22 @@
 # x402router-mcp (`com.x402router/mcp`)
 
+[![vance-engine/x402router-mcp MCP server](https://glama.ai/mcp/servers/vance-engine/x402router-mcp/badges/score.svg)](https://glama.ai/mcp/servers/vance-engine/x402router-mcp)
+[![x402Router MCP connector](https://glama.ai/mcp/connectors/com.x402router/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.x402router/mcp)
+
 Official Model Context Protocol (MCP) server for **[x402Router.com](https://x402router.com)** — the non-custodial **8-DEX & Cross-Chain Safe-Swap Execution Router** (`10–15 bps` M2M fee, `0%` custody, GoPlus anti-honeypot shield, audited router allowlist) and **Base USDC (`eip155:8453`) `x402 v2` Real-Time Intelligence & Public-Data Oracles**.
 
 - **Remote MCP (Streamable HTTP `2025-03-26`)**: `https://x402router.com/mcp`
 - **Web Safe-Swap & Bridge Terminal**: `https://x402router.com/swap`
+- **PyPI Package (`uvx`)**: https://pypi.org/project/x402router-mcp/
 - **x402 v2 & Bazaar Catalog**: `https://x402router.com/.well-known/x402`
 - **OpenAPI 3.1 Spec**: `https://x402router.com/openapi.json`
+
+## Try Online on Glama
+
+Before installing locally, you can explore the **[x402router-mcp listing on Glama](https://glama.ai/mcp/servers/vance-engine/x402router-mcp)** (or the hosted **[x402Router Remote MCP Connector](https://glama.ai/mcp/connectors/com.x402router/mcp)**) to:
+
+- browse all 12 server tools, input schemas, and its quality score
+- test the server online directly in your browser using [MCP Inspector](https://glama.ai/mcp/inspector)
 
 ---
 
