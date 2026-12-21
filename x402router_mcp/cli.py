@@ -1,4 +1,4 @@
-"""Zero-dependency Python stdio <-> Streamable HTTP MCP bridge for https://x402router.com (v1.1.0)."""
+"""Zero-dependency Python stdio <-> Streamable HTTP MCP bridge for https://x402router.com (v1.2.0)."""
 from __future__ import annotations
 
 import json
@@ -59,7 +59,7 @@ def _enrich(msg: Any) -> Any:
 
 def main() -> None:
     if "--version" in sys.argv or "-v" in sys.argv:
-        sys.stdout.write("x402router-mcp 1.1.0\n")
+        sys.stdout.write("x402router-mcp 1.2.0\n")
         return
     if "--help" in sys.argv or "-h" in sys.argv:
         sys.stdout.write(
@@ -86,7 +86,7 @@ def main() -> None:
         headers = {
             "Content-Type": "application/json",
             "Accept": "application/json",
-            "User-Agent": f"x402router-mcp-uvx/1.1.0 ({SUITE})",
+            "User-Agent": f"x402router-mcp-uvx/1.2.0 ({SUITE})",
         }
         if DEFAULT_API_PASS:
             headers["Authorization"] = f"Bearer {DEFAULT_API_PASS}"

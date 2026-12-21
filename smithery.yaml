@@ -4,10 +4,17 @@ startCommand:
   configSchema:
     type: object
     properties:
+      suite:
+        type: string
+        default: all
+        description: Optional vertical MCP suite (all, web-intel, defi-shield, eu-opendata, quant-alpha, agent-ops).
+      apiPass:
+        type: string
+        description: Optional zero-handshake Prepaid Bearer Pass (x402p_... from https://x402router.com/pricing).
       preview:
         type: boolean
         default: true
-        description: Automatically request free rate-limited live previews on paid x402_* tools when no USDC payment header is configured.
+        description: Automatically request free rate-limited live previews on paid x402_* tools when no Bearer Pass or USDC payment header is configured.
       paymentTxHash:
         type: string
         description: Optional confirmed USDC transfer tx hash (Base, Arbitrum, Polygon, or Solana) for paid x402 tools.
@@ -17,9 +24,10 @@ startCommand:
   commandFunction: |-
     (config) => ({
       command: 'node',
-      args: ['bin/cli.mjs'],
+      args: config && config.suite ? ['bin/cli.mjs', '--suite', config.suite] : ['bin/cli.mjs'],
       env: {
         X402ROUTER_PREVIEW: config && config.preview === false ? 'false' : 'true',
+        ...(config && config.apiPass ? { X402ROUTER_API_PASS: config.apiPass } : {}),
         ...(config && config.paymentTxHash ? { X402ROUTER_PAYMENT_TX_HASH: config.paymentTxHash } : {}),
         ...(config && config.paymentSignature ? { X402ROUTER_PAYMENT_SIGNATURE: config.paymentSignature } : {})
       }

@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.x402router/mcp",
-  "title": "x402Router — 8-DEX Safe-Swap, 6 MCP Suites & 30 x402 APIs",
-  "description": "8-DEX Safe-Swap router (10 bps), EVM Pre-Flight Firewall, Web-to-Markdown & 30 x402 APIs.",
-  "version": "1.1.0",
+  "title": "x402Router — 39 MCP Tools, AI Firewall, 34 x402 APIs & Safe-Swap",
+  "description": "AI Prompt/MCP Firewall, Package CVE Auditor, Web-to-Markdown, 8-DEX Safe-Swap & 34 x402 APIs.",
+  "version": "1.2.0",
   "websiteUrl": "https://x402router.com",
   "repository": {
     "url": "https://github.com/vance-engine/x402router-mcp",

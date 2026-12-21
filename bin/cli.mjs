@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * x402router-mcp v1.1.0 — Zero-dependency MCP stdio <-> Streamable HTTP bridge for https://x402router.com
+ * x402router-mcp v1.2.0 — Zero-dependency MCP stdio <-> Streamable HTTP bridge for https://x402router.com
  * Supports all 6 vertical MCP suites (--suite all|web-intel|defi-shield|eu-opendata|quant-alpha|agent-ops)
  * and Zero-Handshake Prepaid Bearer Passes (X402ROUTER_API_PASS=x402p_...).
  */
@@ -28,27 +28,27 @@ const DEFAULT_PAY_CHAIN = (process.env.X402ROUTER_PAYMENT_CHAIN || "").trim();
 const DEFAULT_REF_WALLET = (process.env.X402ROUTER_REFERRER_WALLET || "").trim();
 
 if (process.argv.includes("--version") || process.argv.includes("-v")) {
-  process.stdout.write("x402router-mcp 1.1.0\n");
+  process.stdout.write("x402router-mcp 1.2.0\n");
   process.exit(0);
 }
 
 if (process.argv.includes("--help") || process.argv.includes("-h")) {
   process.stdout.write(
     [
-      "x402router-mcp v1.1.0 — Model Context Protocol server for https://x402router.com",
+      "x402router-mcp v1.2.0 — Model Context Protocol server for https://x402router.com",
       "",
       "Usage (stdio MCP server for Claude Desktop, Claude Code, Cursor, Windsurf, LangGraph):",
       "  npx -y github:vance-engine/x402router-mcp",
-      "  npx -y github:vance-engine/x402router-mcp --suite defi-shield",
+      "  npx -y github:vance-engine/x402router-mcp --suite agent-ops",
       "  uvx x402router-mcp --suite web-intel",
       "",
       "Available --suite options:",
-      "  all          Master Hub (35 tools: 8-DEX Safe-Swap + all 30 x402 APIs)",
-      "  web-intel    Web-to-Markdown, 2026 SEO/GEO/EAA, EU AI Act, RDAP WHOIS & Email/DMARC",
+      "  all          Master Hub (39 tools: 8-DEX Safe-Swap + all 34 x402 APIs)",
+      "  web-intel    Single & Batch Web-to-Markdown, 2026 SEO/GEO/EAA, EU AI Act, RDAP WHOIS & Email/DMARC",
       "  defi-shield  8-DEX Safe-Swap, Bridges, EVM Pre-Flight Firewall, Anti-Rug, Wallet Risk & 11-Chain Gas",
       "  eu-opendata  Official EC VIES VAT, ECB Euribor/FX, Spain PVPC Energy, MITECO Fuel & BOE",
       "  quant-alpha  GS-Quant Regime, Stoikov L2 OFI, Hyperliquid Carry/Squeezes, Polymarket Macro Odds & Yield",
-      "  agent-ops    16-Point x402/Bazaar/MCP Validator, Domain Readiness, LLM/GPU FinOps & Ecosystem Intel",
+      "  agent-ops    AI Prompt & MCP Poisoning Firewall, Package OSV CVE Auditor, 16-Point x402 Validator & FinOps",
       "",
       "Optional environment variables:",
       "  X402ROUTER_API_PASS=x402p_...        Zero-handshake Prepaid Bearer Pass (mint at https://x402router.com/pricing)",
@@ -101,7 +101,7 @@ async function handleLine(line) {
   const headers = {
     "Content-Type": "application/json",
     Accept: "application/json",
-    "User-Agent": `x402router-mcp-stdio/1.1.0 (${SUITE})`,
+    "User-Agent": `x402router-mcp-stdio/1.2.0 (${SUITE})`,
   };
   if (DEFAULT_API_PASS) headers.Authorization = `Bearer ${DEFAULT_API_PASS}`;
   if (DEFAULT_PAY_SIG) headers["PAYMENT-SIGNATURE"] = DEFAULT_PAY_SIG;

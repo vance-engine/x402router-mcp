@@ -4,13 +4,13 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "x402router-mcp"
-version = "1.1.0"
-description = "MCP Server for x402Router.com — Non-Custodial 8-DEX Safe-Swap Router, 6 Specialized MCP Suites & 30 Base/Solana USDC HTTP 402 Real-Time Oracles."
+version = "1.2.0"
+description = "MCP Server for x402Router.com — 6 Specialized MCP Suites (39 Tools), AI Prompt & MCP Firewall, Package CVE Auditor, Batch Web-to-Markdown, 8-DEX Safe-Swap & 34 x402 v2 Oracles."
 readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.10"
 authors = [{ name = "x402Router Contributors (Vance Systems)" }]
-keywords = ["mcp", "x402", "a2a", "base", "usdc", "dex", "solana", "markdown", "defi", "ai-agents"]
+keywords = ["mcp", "x402", "a2a", "prompt-injection", "cve", "markdown", "base", "usdc", "dex", "solana", "defi", "ai-agents"]
 dependencies = []
 
 [project.urls]
